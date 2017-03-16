@@ -9,7 +9,7 @@ Liens utiles
 	http://truffleframework.com/
    - Test RPC : Simulation de portefeuille local
         https://github.com/ethereumjs/testrpc
-   - TODO
+   - TODO : 
         Se concentrer sur un contrat simple, et le réalisé rapidement (~23/03/17).
         A partir de là, imaginer une application originale. En parallèle, avancer sur un squelette de presentation.
         
